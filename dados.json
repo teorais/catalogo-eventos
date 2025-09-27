@@ -1,0 +1,23 @@
+[
+    {
+        "nome": "Show da Xuxa",
+        "cidade": "Goiania",
+        "tipo": "sHoW",
+        "data": "12/07/2025",
+        "preco": 56.85
+    },
+    {
+        "nome": "samba do seu ze",
+        "cidade": "heitorai",
+        "tipo": "palestra",
+        "data": "28/12/2027",
+        "preco": 33.0
+    },
+    {
+        "nome": "boteco com os cria",
+        "cidade": "goiania",
+        "tipo": "social",
+        "data": "10/05/2024",
+        "preco": 20.0
+    }
+]
